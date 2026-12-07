@@ -1,0 +1,24 @@
+[lint]
+select = ["ALL"]
+ignore = [
+    "COM812",
+
+    "D203",
+    "D213",
+
+    "CPY001",
+    "T201",
+    "E501",
+    "EM101",
+    "EM102",
+    "TRY003",
+]
+
+[lint.per-file-ignores]
+"tests/**/*.py" = [
+    "S101",
+    "PLR2004",
+    "D",
+    "ANN201",
+    "N806",
+]
